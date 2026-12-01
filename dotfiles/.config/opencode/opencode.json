@@ -5,9 +5,6 @@
     "auto": true,
     "prune": true
   },
-  "plugin": [
-    "opencode-scheduler@latest"
-  ],
   "keybinds": {
     "app_exit": "ctrl+d",
     "input_submit": "alt+return",
