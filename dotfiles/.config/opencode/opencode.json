@@ -119,29 +119,6 @@
           },
           "reasoning": true
         },
-        "fzwz-fable-5-2": {
-          "name": "fzwz-fable-5-2 (CPA)",
-          "limit": {
-            "context": 1000000,
-            "output": 32768
-          },
-          "cost": {
-            "input": 8,
-            "output": 40,
-            "cache_read": 0.2,
-            "cache_write": 10
-          },
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning": true
-        },
         "fzwz-opus-5-5": {
           "name": "fzwz-opus-5-5 (CPA)",
           "limit": {
@@ -162,28 +139,6 @@
             "output": [
               "text"
             ]
-          },
-          "reasoning": true
-        },
-        "gemini-4-argon-high": {
-          "name": "gemini-4-argon-high (CPA)",
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "cost": {
-            "input": 2,
-            "output": 10,
-            "cache_read": 0.1
-          },
-          "limit": {
-            "context": 1048576,
-            "output": 32768
           },
           "reasoning": true
         },
@@ -321,6 +276,28 @@
             "output": 32768
           },
           "reasoning": true
+        },
+        "minimax-m4": {
+          "name": "minimax-m4 (CPA)",
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "cost": {
+            "input": 0.8,
+            "output": 3.1,
+            "cache_read": 0.05
+          },
+          "limit": {
+            "context": 1000000,
+            "output": 32768
+          }
         }
       }
     }
