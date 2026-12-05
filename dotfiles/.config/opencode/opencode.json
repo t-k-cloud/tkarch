@@ -23,7 +23,7 @@
         "baseURL": "http://yetiarch:30000/v1"
       },
       "models": {
-        "LocalQwen": {
+        "qwen3-fp8": {
           "name": "Qwen3.8-FP8",
           "limit": {
             "context": 262144,
