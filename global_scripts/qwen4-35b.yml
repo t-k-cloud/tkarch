@@ -8,7 +8,7 @@ services:
       HF_HUB_OFFLINE: "1"
       TRANSFORMERS_OFFLINE: "1"
       NCCL_P2P_DISABLE: "1"
-      VLLM_PP_LAYER_PARTITION: 10,11,11,8
+      VLLM_PP_LAYER_PARTITION: 9,12,11,8
     ports:
       - "127.0.0.1:18541:8000"
     volumes:
@@ -27,10 +27,11 @@ services:
       --pipeline-parallel-size, "4",
       --distributed-executor-backend, mp,
       --max-model-len, auto,
-      --max-num-seqs, "2",
+      --max-num-seqs, "4",
       --max-num-batched-tokens, "1024",
       --gpu-memory-utilization, "0.97",
       --limit-mm-per-prompt, '{"image":1,"video":0}',
+      --mm-processor-kwargs, '{"images_kwargs":{"size":{"shortest_edge":4096,"longest_edge":40000}}}',
       --disable-flashinfer-autotune,
       --kv-cache-dtype, fp8,
       --attention-config.indexer_kv_dtype, bf16,
