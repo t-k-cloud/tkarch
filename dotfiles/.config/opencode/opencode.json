@@ -42,7 +42,7 @@
         "qwen4-fp8": {
           "name": "Qwen4-35B-FP8",
           "limit": {
-            "context": 900000,
+            "context": 860000,
             "output": 65536
           },
           "modalities": {
