@@ -159,6 +159,28 @@
           },
           "reasoning": true
         },
+        "gemini-4-carbon": {
+          "name": "gemini-4-carbon (CPA)",
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "cost": {
+            "input": 4,
+            "output": 20,
+            "cache_read": 0.2
+          },
+          "limit": {
+            "context": 1048576,
+            "output": 32768
+          }
+        },
         "gemini-4-hydrogen-xhigh": {
           "name": "gemini-4-hydrogen-xhigh (CPA)",
           "modalities": {
