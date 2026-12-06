@@ -16,7 +16,12 @@ services:
     ports:
       - "30000:30000"
     volumes:
-      - /mnt/asus_card/hfdownloader/Models/Qwen/Qwen4-35B-A3B-FP8/Qwen/Qwen4-35B-A3B-FP8:/model:ro
+      - type: bind
+        source: ${MODEL_PATH:-/mnt/asus_card/hfdownloader/Models/Qwen/Qwen4-35B-A3B-FP8/Qwen/Qwen4-35B-A3B-FP8}
+        target: /model
+        read_only: true
+        bind:
+          create_host_path: false
     deploy:
       resources:
         reservations:
