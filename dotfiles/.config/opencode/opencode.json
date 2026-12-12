@@ -225,29 +225,6 @@
           },
           "reasoning": true
         },
-        "gpt-6.2-astra": {
-          "name": "gpt-6.2-astra (CPA)",
-          "cost": {
-            "input": 8,
-            "output": 40,
-            "cache_read": 0.4,
-            "cache_write": 10
-          },
-          "limit": {
-            "context": 1050000,
-            "output": 32768
-          },
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning": true
-        },
         "gpt-6.2-sol": {
           "cost": {
             "input": 2,
@@ -270,6 +247,29 @@
             ]
           },
           "reasoning": true
+        },
+        "gpt-6.3-astra": {
+          "name": "gpt-6.3-astra (CPA)",
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "cost": {
+            "input": 8,
+            "output": 40,
+            "cache_read": 0.4,
+            "cache_write": 10
+          },
+          "limit": {
+            "context": 1050000,
+            "output": 32768
+          }
         },
         "highclaws-flash": {
           "name": "highclaws-flash (CPA)",
